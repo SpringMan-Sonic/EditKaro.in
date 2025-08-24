@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Editkaro.in Portfolio</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="bg-animated">
+  <div class="bg-blob"></div>
+  <div class="bg-blob b2"></div>
+</div>
+<header class="header">
+  <div class="container nav">
+    <div class="brand">
+      <div class="logo">EK</div>
+      <h1>Editkaro.in<br><span>Video & Media Agency</span></h1>
+    </div>
+    <div class="actions">
+      <button class="button">Contact</button>
+    </div>
+  </div>
+</header>
+<section class="container hero">
+  <div class="hero-card">
+    <div class="glow"></div>
+    <div class="hero-content">
+      <h2 class="tagline">Transforming Stories into Stunning Visuals</h2>
+      <p class="subtitle">We create content that speaks for itself – from short-form to cinematic documentaries.</p>
+      <div class="kpi">
+        <div class="chip">Shorts</div>
+        <div class="chip">Gaming</div>
+        <div class="chip">eCommerce</div>
+        <div class="chip">Football</div>
+      </div>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="stats">
+      <div class="stat"><div class="num">200+</div><h3>Projects</h3></div>
+      <div class="stat"><div class="num">50+</div><h3>Clients</h3></div>
+      <div class="stat"><div class="num">1M+</div><h3>Views</h3></div>
+      <div class="stat"><div class="num">5+</div><h3>Years</h3></div>
+    </div>
+  </div>
+</section>
+<div class="container toolbar">
+  <div class="search"><input type="text" id="search" placeholder="Search videos..."></div>
+  <div class="filters">
+    <div class="filter active" data-category="all">All</div>
+    <div class="filter" data-category="short">Short-form</div>
+    <div class="filter" data-category="long">Long-form</div>
+    <div class="filter" data-category="gaming">Gaming</div>
+    <div class="filter" data-category="football">Football</div>
+    <div class="filter" data-category="ads">Ads</div>
+    <div class="filter" data-category="anime">Anime</div>
+    <div class="filter" data-category="documentary">Documentary</div>
+  </div>
+</div>
+<div class="container grid" id="portfolio">
+  <div class="card" data-category="short">
+    <img src="assets/shortform.jpg" height="100%" width="100%"/>
+     <div class="overlay">Short-form Edit</div>
+  </div>
+  <div class="card" data-category="gaming">
+    <img src="assets/gaming1.webp" height="100%" width="100%" />
+    <div class="overlay">Gaming Edit</div>
+  </div>
+  <div class="card" data-category="football">
+    <img src="assets/football1.jpg" height="100%" width="100%"/>
+    <div class="overlay">Football Edit</div>
+  </div>
+  <div class="card" data-category="ads">
+    <img src="assets/ecommerce.png"height="100%" width="100%" />
+    <div class="overlay">Ecommerce Ad</div>
+  </div>
+  <div class="card" data-category="documentary">
+    <img src="assets/documentary.jpg" height="100%" width="100%"/>
+    <div class="overlay">Documentary</div>
+  </div>
+  <div class="card" data-category="anime">
+    <img src="assets/anime.jpg" height="100%" width="100%"/>
+    <div class="overlay">Anime Edit</div>
+  </div>
+</div>
+<script src="script.js"></script>
+</body>
+</html>
